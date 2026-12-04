@@ -1,21 +1,9 @@
 {
-  "date": "2026-12-02",
-  "signals": [
-    {
-      "stock_id": "3178",
-      "strategy": "布林突破",
-      "close": 71.0,
-      "vol_ratio": 2.3,
-      "rsi": 61.3,
-      "pct_change": 9.91,
-      "revenue": 163418000,
-      "yoy": 49.62,
-      "revenue_all_time_high": true
-    }
-  ],
+  "date": "2026-12-03",
+  "signals": [],
   "summary": {
     "fundamental_pass": 83,
     "volume_top50": 50,
-    "final_signals": 1
+    "final_signals": 0
   }
 }
