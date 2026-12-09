@@ -1,21 +1,9 @@
 {
-  "date": "2026-12-07",
-  "signals": [
-    {
-      "stock_id": "5203",
-      "strategy": "布林突破",
-      "close": 61.3,
-      "vol_ratio": 3.3,
-      "rsi": 71.5,
-      "pct_change": 2.17,
-      "revenue": 327197000,
-      "yoy": 39.46,
-      "revenue_all_time_high": true
-    }
-  ],
+  "date": "2026-12-08",
+  "signals": [],
   "summary": {
     "fundamental_pass": 83,
     "volume_top50": 50,
-    "final_signals": 1
+    "final_signals": 0
   }
 }
