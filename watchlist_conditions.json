@@ -1,21 +1,9 @@
 {
-  "date": "2026-12-09",
-  "signals": [
-    {
-      "stock_id": "2395",
-      "strategy": "布林突破",
-      "close": 673.0,
-      "vol_ratio": 2.1,
-      "rsi": 67.9,
-      "pct_change": 2.91,
-      "revenue": 11335768000,
-      "yoy": 88.42,
-      "revenue_all_time_high": true
-    }
-  ],
+  "date": "2026-12-10",
+  "signals": [],
   "summary": {
     "fundamental_pass": 83,
     "volume_top50": 50,
-    "final_signals": 1
+    "final_signals": 0
   }
 }
