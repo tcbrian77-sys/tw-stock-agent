@@ -1,9 +1,21 @@
 {
-  "date": "2026-12-10",
-  "signals": [],
+  "date": "2026-12-11",
+  "signals": [
+    {
+      "stock_id": "8088",
+      "strategy": "布林突破",
+      "close": 36.1,
+      "vol_ratio": 4.5,
+      "rsi": 66.1,
+      "pct_change": 7.6,
+      "revenue": 666555000,
+      "yoy": 248.24,
+      "revenue_all_time_high": true
+    }
+  ],
   "summary": {
-    "fundamental_pass": 83,
+    "fundamental_pass": 79,
     "volume_top50": 50,
-    "final_signals": 0
+    "final_signals": 1
   }
 }
