@@ -36,7 +36,6 @@
   },
   "UCuXjCbU_zwwuE0rMbJfY9aQ": {
     "seen": [
-      "ksN-v31E8dM",
       "Lop-b8_NAD8",
       "z4C1xTYF8f0",
       "IDLcoTHi75E",
@@ -65,11 +64,10 @@
       "dzjseHB0leM",
       "auSdYcmodjg",
       "OP9QDFQ0-9Y",
-      "EY0wgW5hP4I"
+      "EY0wgW5hP4I",
+      "q2jes2kbo8I"
     ],
-    "failed": {
-      "q2jes2kbo8I": 2
-    }
+    "failed": {}
   },
   "UCQvsuaih5lE0n_Ne54nNezg": {
     "seen": [
@@ -111,7 +109,10 @@
       "G_iTprr9D_E": 2,
       "5SseiBSX7rU": 2,
       "02QhbIOVDUY": 2,
-      "w_W-117Mkt4": 2
+      "w_W-117Mkt4": 2,
+      "o4MJNSN_VBE": 1,
+      "vFrfdpUMwxU": 1,
+      "fvC2RHU-MXw": 1
     }
   }
 }
