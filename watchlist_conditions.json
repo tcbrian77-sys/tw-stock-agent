@@ -1,43 +1,21 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "signals": [
     {
-      "stock_id": "2395",
-      "strategy": "布林突破",
-      "close": 776.0,
-      "vol_ratio": 1.6,
-      "rsi": 74.9,
-      "pct_change": 9.92,
-      "revenue": 11694465000,
-      "yoy": 97.54,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "3189",
+      "stock_id": "6510",
       "strategy": "超賣反彈",
-      "close": 411.0,
-      "vol_ratio": 1.1,
-      "rsi": 30.0,
-      "pct_change": -7.95,
-      "revenue": 5472054000,
-      "yoy": 55.4,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "8088",
-      "strategy": "布林突破",
-      "close": 38.6,
-      "vol_ratio": 2.3,
-      "rsi": 65.2,
-      "pct_change": 0.0,
-      "revenue": 666555000,
-      "yoy": 248.24,
+      "close": 2000.0,
+      "vol_ratio": 0.9,
+      "rsi": 22.2,
+      "pct_change": -0.74,
+      "revenue": 801204000,
+      "yoy": 101.01,
       "revenue_all_time_high": true
     }
   ],
   "summary": {
     "fundamental_pass": 79,
     "volume_top50": 50,
-    "final_signals": 3
+    "final_signals": 1
   }
 }
