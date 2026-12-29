@@ -1,46 +1,35 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "signals": [
+    {
+      "stock_id": "1802",
+      "strategy": "超賣反彈",
+      "close": 49.65,
+      "vol_ratio": 1.0,
+      "rsi": 29.1,
+      "pct_change": -0.7,
+      "revenue": 5683069000,
+      "yoy": 57.58,
+      "revenue_all_time_high": true
+    },
     {
       "stock_id": "2355",
       "strategy": "超賣反彈",
-      "close": 58.6,
+      "close": 55.3,
       "vol_ratio": 0.7,
-      "rsi": 25.2,
-      "pct_change": 0.17,
+      "rsi": 28.3,
+      "pct_change": -5.63,
       "revenue": 1941764000,
       "yoy": 56.25,
       "revenue_all_time_high": true
     },
     {
-      "stock_id": "2383",
-      "strategy": "超賣反彈",
-      "close": 3250.0,
-      "vol_ratio": 0.9,
-      "rsi": 27.5,
-      "pct_change": 5.18,
-      "revenue": 26512098000,
-      "yoy": 226.14,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "3037",
-      "strategy": "超賣反彈",
-      "close": 561.0,
-      "vol_ratio": 0.9,
-      "rsi": 27.7,
-      "pct_change": 5.45,
-      "revenue": 19751418000,
-      "yoy": 71.14,
-      "revenue_all_time_high": true
-    },
-    {
       "stock_id": "3167",
       "strategy": "超賣反彈",
-      "close": 483.0,
+      "close": 467.0,
       "vol_ratio": 0.8,
-      "rsi": 23.7,
-      "pct_change": 1.79,
+      "rsi": 27.2,
+      "pct_change": -3.31,
       "revenue": 1428007000,
       "yoy": 190.96,
       "revenue_all_time_high": true
@@ -48,10 +37,10 @@
     {
       "stock_id": "3189",
       "strategy": "超賣反彈",
-      "close": 357.5,
-      "vol_ratio": 1.0,
-      "rsi": 21.2,
-      "pct_change": 0.85,
+      "close": 356.0,
+      "vol_ratio": 0.7,
+      "rsi": 24.8,
+      "pct_change": -0.42,
       "revenue": 5472054000,
       "yoy": 55.4,
       "revenue_all_time_high": true
@@ -59,21 +48,32 @@
     {
       "stock_id": "4927",
       "strategy": "超賣反彈",
-      "close": 33.4,
+      "close": 33.0,
       "vol_ratio": 0.8,
-      "rsi": 23.5,
-      "pct_change": 5.03,
+      "rsi": 27.6,
+      "pct_change": -1.2,
       "revenue": 1838457000,
       "yoy": 115.96,
       "revenue_all_time_high": true
     },
     {
+      "stock_id": "6510",
+      "strategy": "超賣反彈",
+      "close": 1675.0,
+      "vol_ratio": 1.0,
+      "rsi": 19.6,
+      "pct_change": 0.0,
+      "revenue": 801204000,
+      "yoy": 101.01,
+      "revenue_all_time_high": true
+    },
+    {
       "stock_id": "6672",
       "strategy": "超賣反彈",
-      "close": 312.5,
+      "close": 307.0,
       "vol_ratio": 0.8,
-      "rsi": 25.0,
-      "pct_change": 3.48,
+      "rsi": 28.9,
+      "pct_change": -1.76,
       "revenue": 1289447000,
       "yoy": 260.23,
       "revenue_all_time_high": true
@@ -81,18 +81,29 @@
     {
       "stock_id": "8046",
       "strategy": "超賣反彈",
-      "close": 459.5,
-      "vol_ratio": 2.5,
-      "rsi": 18.3,
-      "pct_change": 3.26,
+      "close": 453.5,
+      "vol_ratio": 1.0,
+      "rsi": 21.6,
+      "pct_change": -1.31,
       "revenue": 6687764000,
       "yoy": 89.22,
+      "revenue_all_time_high": true
+    },
+    {
+      "stock_id": "8070",
+      "strategy": "超賣反彈",
+      "close": 37.75,
+      "vol_ratio": 2.2,
+      "rsi": 19.9,
+      "pct_change": -2.08,
+      "revenue": 2522963000,
+      "yoy": 52.74,
       "revenue_all_time_high": true
     }
   ],
   "summary": {
     "fundamental_pass": 79,
     "volume_top50": 50,
-    "final_signals": 8
+    "final_signals": 9
   }
 }
