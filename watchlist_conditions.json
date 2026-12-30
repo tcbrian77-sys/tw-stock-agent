@@ -1,101 +1,35 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "signals": [
     {
-      "stock_id": "1802",
-      "strategy": "超賣反彈",
-      "close": 49.65,
-      "vol_ratio": 1.0,
-      "rsi": 29.1,
-      "pct_change": -0.7,
-      "revenue": 5683069000,
-      "yoy": 57.58,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "2355",
-      "strategy": "超賣反彈",
-      "close": 55.3,
-      "vol_ratio": 0.7,
-      "rsi": 28.3,
-      "pct_change": -5.63,
-      "revenue": 1941764000,
-      "yoy": 56.25,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "3167",
-      "strategy": "超賣反彈",
-      "close": 467.0,
-      "vol_ratio": 0.8,
-      "rsi": 27.2,
-      "pct_change": -3.31,
-      "revenue": 1428007000,
-      "yoy": 190.96,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "3189",
-      "strategy": "超賣反彈",
-      "close": 356.0,
-      "vol_ratio": 0.7,
-      "rsi": 24.8,
-      "pct_change": -0.42,
-      "revenue": 5472054000,
-      "yoy": 55.4,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "4927",
-      "strategy": "超賣反彈",
-      "close": 33.0,
-      "vol_ratio": 0.8,
-      "rsi": 27.6,
-      "pct_change": -1.2,
-      "revenue": 1838457000,
-      "yoy": 115.96,
+      "stock_id": "5536",
+      "strategy": "布林突破",
+      "close": 783.0,
+      "vol_ratio": 2.0,
+      "rsi": 63.2,
+      "pct_change": 5.81,
+      "revenue": 8725194000,
+      "yoy": 134.12,
       "revenue_all_time_high": true
     },
     {
       "stock_id": "6510",
       "strategy": "超賣反彈",
-      "close": 1675.0,
+      "close": 1745.0,
       "vol_ratio": 1.0,
-      "rsi": 19.6,
-      "pct_change": 0.0,
+      "rsi": 24.8,
+      "pct_change": 4.18,
       "revenue": 801204000,
       "yoy": 101.01,
       "revenue_all_time_high": true
     },
     {
-      "stock_id": "6672",
-      "strategy": "超賣反彈",
-      "close": 307.0,
-      "vol_ratio": 0.8,
-      "rsi": 28.9,
-      "pct_change": -1.76,
-      "revenue": 1289447000,
-      "yoy": 260.23,
-      "revenue_all_time_high": true
-    },
-    {
-      "stock_id": "8046",
-      "strategy": "超賣反彈",
-      "close": 453.5,
-      "vol_ratio": 1.0,
-      "rsi": 21.6,
-      "pct_change": -1.31,
-      "revenue": 6687764000,
-      "yoy": 89.22,
-      "revenue_all_time_high": true
-    },
-    {
       "stock_id": "8070",
       "strategy": "超賣反彈",
-      "close": 37.75,
-      "vol_ratio": 2.2,
-      "rsi": 19.9,
-      "pct_change": -2.08,
+      "close": 39.35,
+      "vol_ratio": 1.2,
+      "rsi": 25.4,
+      "pct_change": 4.24,
       "revenue": 2522963000,
       "yoy": 52.74,
       "revenue_all_time_high": true
@@ -104,6 +38,6 @@
   "summary": {
     "fundamental_pass": 79,
     "volume_top50": 50,
-    "final_signals": 9
+    "final_signals": 3
   }
 }
